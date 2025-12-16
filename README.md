@@ -1,10 +1,10 @@
 # Mandelbulb
 
-A Python project for generating and visualizing Mandelbulb fractals.
+A Python project for generating Mandelbulb fractals.
 
 ## Description
 
-This project generates 3D Mandelbulb fractals and provides tools for visualization and analysis.
+This project generates 3D Mandelbulb fractals.
 
 ## Installation
 
@@ -35,15 +35,7 @@ jupyter notebook Mandelbulb.ipynb
 
 ## Requirements
 
-See `mandelbulb.yml` for full dependency list.
-
-## License
-
-[Add your license here]
-
-## Contributing
-
-[Add contribution guidelines here]
+See `mandelbulb.yml` for full dependency list. But basically, tifffile for saving, numpy and numba for volumes and computations.
 
 ## Author
 
