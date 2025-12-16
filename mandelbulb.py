@@ -1,12 +1,9 @@
 #!/bin/env python
 
 import numpy as np
-import matplotlib.pyplot as plt
-from mpl_toolkits.mplot3d import Axes3D
 from numba import njit, prange
 import warnings
 warnings.filterwarnings('ignore')
-import nrrd
 import tifffile
 import argparse
 
